@@ -32,6 +32,9 @@ Le serveur BIND était configuré avec listen-on { 127.0.0.1; }; ce qui veut dir
 
 2. Le serveur n'était pas configuré pour gérer le domaine.  
 <img width="786" height="335" alt="image" src="https://github.com/user-attachments/assets/1dba9ac9-483f-41d4-be4a-29c948cd6ace" />  
+
+** Configuration du forwarding sur le résolveur (192.168.0.2) **  
+
 <img width="809" height="519" alt="image" src="https://github.com/user-attachments/assets/3594f6db-e270-4973-81dc-8b26cfe9bc94" />  
 
 3. Enregistrements DNS ( Resource Records) pour le domaine woodytoys.lab  
@@ -43,12 +46,14 @@ Ce fichier est essentiel, il sert de registre officiel pour tous les noms et adr
 <img width="1050" height="613" alt="image" src="https://github.com/user-attachments/assets/6e6ec6b5-f157-47df-8ff6-c48bc1d2646a" />
 
 
-4. Configuration du Forwarding sur le résolveur (192.168.0.2).  
-Ajout de la déclaration du forwarding.  
+4. Configuration de BIND sur le résolveur (192.168.0.2).  
+Il gère les différentes zones de nom de domaine.  
+ 
 <img width="575" height="676" alt="image" src="https://github.com/user-attachments/assets/95a471a5-a056-469a-a6c5-fd0d0d38d453" />
 
 
-J'ai commentée la zone reverse pour éviter un conflit de forwarding.  
+La zonne reverse était configuré comme type forward; ce qui créait un conflit empêchant le forwarding de la zone woodytoys.lab de fonctionner correctement. C'est pour cette raison que j'ai mis en commentaire cette zone reverse.  
+
 
 
 !!! N'hésitez pas à nettoyer le cache car j'ai eu beaucoup de changement qui ne se sont pas mis à jour à cause de ça. ("service named stop", "rm -rf /var/cache/bind/*", "service named start").  
