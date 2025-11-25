@@ -24,7 +24,8 @@ On peut voir que les clients ont bien un ip chacun ce qui veut dire que ce n'est
 
 ## Correction DNS  
 1. Ecoute sur le serveur SOA (192.168.0.3)  
-Il n'écoutait que sur 127.0.0.1 du coup j'ai corrigé par listen-on { any; };  
+Le serveur BIND était configuré avec listen-on { 127.0.0.1; }; ce qui veut dire qu'il ne répond qu'à lui même. C'est à cause de ça que le résolveur ne pouvait pas obtenir de réponse du SOA tant que cette ligne n'était pas corrigé --> listen-on { any; };.  
+ 
 <img width="984" height="607" alt="image" src="https://github.com/user-attachments/assets/5f52aac4-b633-47e2-ae7f-3f4e4d198027" />
 
 !!! N'oubliez pas de reload à chaque changement de configuration avec la commande "rndc reload" !!!  
@@ -41,6 +42,7 @@ Ajout de la déclaration du forwarding.
 
 
 J'ai commentée la zone reverse pour éviter un conflit de forwarding.  
+
 
 !!! N'hésitez pas à nettoyer le cache car j'ai eu beaucoup de changement qui ne se sont pas mis à jour à cause de ça. ("service named stop", "rm -rf /var/cache/bind/*", "service named start").  
 
