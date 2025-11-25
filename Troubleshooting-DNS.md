@@ -18,6 +18,8 @@ On peut voir que pour google.com le Status est "NoError" et que pour "www.woodyt
 
 
 1. Vérification des ips des clients.  
+On peut voir que les clients ont bien un ip chacun ce qui veut dire que ce n'est pas un problème de connectivité.  
+
 <img width="1629" height="579" alt="image" src="https://github.com/user-attachments/assets/2043617f-140d-46d3-a753-2a31b89dc584" />  
 
 ## Correction DNS  
