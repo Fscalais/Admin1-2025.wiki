@@ -33,7 +33,7 @@ Le serveur BIND était configuré avec listen-on { 127.0.0.1; }; ce qui veut dir
 2. Le serveur n'était pas configuré pour gérer le domaine.  
 <img width="786" height="335" alt="image" src="https://github.com/user-attachments/assets/1dba9ac9-483f-41d4-be4a-29c948cd6ace" />  
 
-** Configuration du forwarding sur le résolveur (192.168.0.2) **  
+**Configuration du forwarding sur le résolveur (192.168.0.2)**  
 
 <img width="809" height="519" alt="image" src="https://github.com/user-attachments/assets/3594f6db-e270-4973-81dc-8b26cfe9bc94" />  
 
