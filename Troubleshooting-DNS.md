@@ -66,4 +66,10 @@ La commande "dig @192.168.0.2 www.woodytoys.lab" est censée renvoyer status "NO
 
 <img width="811" height="536" alt="image" src="https://github.com/user-attachments/assets/bc9a3715-d44e-4892-ad3c-b9338d54bb98" />
 
+## Conclusion  
+Le rapport confirme que les problèmes liés aux services locaux étaient dû au serveur DNS. Le troubleshooting a permis d'identifier et de corriger les points suivants :   
+* Ecoute SOA : Le serveur d'autorité (192.168.0.3) était isolé du réseau local par la directive listen-on.  
+* Problème de zone : Le domaine interne woodytoys.lab n'atait pas déclaré et l'enregistrement www manquait sur le serveur SOA.  
+* Problème de forwarding : Le résolveur (192.168.0.2) ne déléguait pas correctement les requêtes locales à cause de la configuration de la zone inverse.  
 
+Après un nettoyage final du cache BIND (voir plus haut), le système DNS fonctionne de manière optimale.  
