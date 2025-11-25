@@ -39,7 +39,7 @@ Le serveur BIND était configuré avec listen-on { 127.0.0.1; }; ce qui veut dir
 
 3. Enregistrements DNS ( Resource Records) pour le domaine woodytoys.lab  
 Ce fichier est essentiel, il sert de registre officiel pour tous les noms et adresses IP du domaine woodytoys.lab.  
-* Enregistrement qui dit que le nom www.woodytoys.lab doit être traduit en 192.168.0.4.  
+* L'enregistrement www qui dit que le nom www.woodytoys.lab doit être traduit en 192.168.0.4.  
 * L'enregistrement SOA dit que ce serveur (192.168.0.3) est l'autorité pour cette zone.  
 * L'enregistrement NS dit que soa.woodytoys.lab est le serveur de noms pour le domaine.  
 
