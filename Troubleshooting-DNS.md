@@ -8,3 +8,44 @@
 
 
 ## Bug report
+Le directeur se plaint de problèmes de connexion Internet ou d'accès aux services de l'entreprise.  
+* Echec DNS local mais pas public  
+<img width="746" height="641" alt="image" src="https://github.com/user-attachments/assets/5ac09ffe-d5d2-4be4-8ad6-c6b95406f888" />
+<img width="1289" height="496" alt="image" src="https://github.com/user-attachments/assets/f2e2b0ed-cd47-4672-982b-8c4cca54b710" />
+ On peut voir que pour google.com le Status est "NoError" et que pour "www.woodytoys.lab" le Status est "NXDOMAIN". Ce qui veut dire que l'accès Internet et le forwarding global de résolveur fonctionnent. Mais que le résolveur ne sait pas où trouver le domaine interne.
+
+
+1. Vérification des ips des clients.  
+<img width="1629" height="579" alt="image" src="https://github.com/user-attachments/assets/2043617f-140d-46d3-a753-2a31b89dc584" />  
+
+## Correction DNS  
+1. Ecoute sur le serveur SOA (192.168.0.3)  
+Il n'écoutait que sur 127.0.0.1 du coup j'ai corrigé par listen-on { any; };  
+<img width="984" height="607" alt="image" src="https://github.com/user-attachments/assets/5f52aac4-b633-47e2-ae7f-3f4e4d198027" />
+
+!!! N'oubliez pas de reload à chaque changement de configuration avec la commande "rndc reload" !!!  
+
+2. Le serveur n'était pas configuré pour gérer le domaine.  
+<img width="786" height="335" alt="image" src="https://github.com/user-attachments/assets/1dba9ac9-483f-41d4-be4a-29c948cd6ace" />
+<img width="1050" height="613" alt="image" src="https://github.com/user-attachments/assets/6e6ec6b5-f157-47df-8ff6-c48bc1d2646a" />
+
+
+3. Configuration du Forwarding sur le résolveur (192.168.0.2).  
+Ajout de la déclaration du forwarding.  
+<img width="809" height="519" alt="image" src="https://github.com/user-attachments/assets/3594f6db-e270-4973-81dc-8b26cfe9bc94" />
+<img width="575" height="676" alt="image" src="https://github.com/user-attachments/assets/95a471a5-a056-469a-a6c5-fd0d0d38d453" />
+
+
+J'ai commentée la zone reverse pour éviter un conflit de forwarding.  
+
+!!! N'hésitez pas à nettoyer le cache car j'ai eu beaucoup de changement qui ne se sont pas mis à jour à cause de ça. ("service named stop", "rm -rf /var/cache/bind/*", "service named start").  
+
+## Validation finale  
+
+La commande "dig @192.168.0.2 www.woodytoys.lab" est censée renvoyer status "NOERROR".  
+
+<img width="1639" height="176" alt="image" src="https://github.com/user-attachments/assets/0f1911e8-22ec-4e94-9329-1ee2ef02e8a4" />
+
+<img width="811" height="536" alt="image" src="https://github.com/user-attachments/assets/bc9a3715-d44e-4892-ad3c-b9338d54bb98" />
+
+
