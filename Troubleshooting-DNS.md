@@ -11,8 +11,10 @@
 Le directeur se plaint de problèmes de connexion Internet ou d'accès aux services de l'entreprise.  
 * Echec DNS local mais pas public  
 <img width="746" height="641" alt="image" src="https://github.com/user-attachments/assets/5ac09ffe-d5d2-4be4-8ad6-c6b95406f888" />
-<img width="1289" height="496" alt="image" src="https://github.com/user-attachments/assets/f2e2b0ed-cd47-4672-982b-8c4cca54b710" />
- On peut voir que pour google.com le Status est "NoError" et que pour "www.woodytoys.lab" le Status est "NXDOMAIN". Ce qui veut dire que l'accès Internet et le forwarding global de résolveur fonctionnent. Mais que le résolveur ne sait pas où trouver le domaine interne.
+<img width="1289" height="496" alt="image" src="https://github.com/user-attachments/assets/f2e2b0ed-cd47-4672-982b-8c4cca54b710" />  
+
+On peut voir que pour google.com le Status est "NoError" et que pour "www.woodytoys.lab" le Status est "NXDOMAIN". Ce qui veut dire que l'accès Internet et le forwarding global de résolveur fonctionnent. Mais que le résolveur ne sait pas où trouver le domaine interne.  
+
 
 
 1. Vérification des ips des clients.  
