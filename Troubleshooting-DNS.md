@@ -31,13 +31,20 @@ Le serveur BIND était configuré avec listen-on { 127.0.0.1; }; ce qui veut dir
 !!! N'oubliez pas de reload à chaque changement de configuration avec la commande "rndc reload" !!!  
 
 2. Le serveur n'était pas configuré pour gérer le domaine.  
-<img width="786" height="335" alt="image" src="https://github.com/user-attachments/assets/1dba9ac9-483f-41d4-be4a-29c948cd6ace" />
+<img width="786" height="335" alt="image" src="https://github.com/user-attachments/assets/1dba9ac9-483f-41d4-be4a-29c948cd6ace" />  
+<img width="809" height="519" alt="image" src="https://github.com/user-attachments/assets/3594f6db-e270-4973-81dc-8b26cfe9bc94" />  
+
+3. Enregistrements DNS ( Resource Records) pour le domaine woodytoys.lab  
+Ce fichier est essentiel, il sert de registre officiel pour tous les noms et adresses IP du domaine woodytoys.lab.  
+* Enregistrement qui dit que le nom www.woodytoys.lab doit être traduit en 192.168.0.4.  
+* L'enregistrement SOA dit que ce serveur (192.168.0.3) est l'autorité pour cette zone.  
+* L'enregistrement NS dit que soa.woodytoys.lab est le serveur de noms pour le domaine.  
+
 <img width="1050" height="613" alt="image" src="https://github.com/user-attachments/assets/6e6ec6b5-f157-47df-8ff6-c48bc1d2646a" />
 
 
-3. Configuration du Forwarding sur le résolveur (192.168.0.2).  
+4. Configuration du Forwarding sur le résolveur (192.168.0.2).  
 Ajout de la déclaration du forwarding.  
-<img width="809" height="519" alt="image" src="https://github.com/user-attachments/assets/3594f6db-e270-4973-81dc-8b26cfe9bc94" />
 <img width="575" height="676" alt="image" src="https://github.com/user-attachments/assets/95a471a5-a056-469a-a6c5-fd0d0d38d453" />
 
 
