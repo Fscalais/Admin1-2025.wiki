@@ -6,6 +6,10 @@
 
 ***
 
+# Version initiale  
+https://github.com/Fscalais/Admin1-2025/wiki/Troubleshooting-DNS/df4dbf7e8d0ac0c13ccca8910cc9cbf2fea839c3
+
+
 
 ## Bug report
 Le directeur se plaint de problèmes de connexion Internet ou d'accès aux services de l'entreprise.  
