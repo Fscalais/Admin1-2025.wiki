@@ -1,7 +1,7 @@
 # Troubleshooting Web  
 
-Auteur(s) : Scalais Florian
-Date : 12/01/2026
+Auteur(s) : Scalais Florian  
+Date : 12/01/2026  
 Usage des IAGs : Correction orthographe et syntaxe.  
 
 ## Bug report  
