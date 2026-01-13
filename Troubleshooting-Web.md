@@ -13,9 +13,11 @@ Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre,
 
 ## Collecte des symptômes  
 <img width="769" height="88" alt="image" src="https://github.com/user-attachments/assets/664c843c-0929-47da-a06c-e14eaf21e6a4" />   
+
 Le serveur dit que la ressource www.woodytoys.lab n'existe pas. Pourtant ...    
 
 <img width="761" height="250" alt="image" src="https://github.com/user-attachments/assets/657b68ff-fa17-4134-9649-29be32cc8a89" />   
+
 Index.html fonctionne.    
 
 ## Identification et description du problème   
