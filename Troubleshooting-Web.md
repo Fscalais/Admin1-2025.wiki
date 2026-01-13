@@ -12,14 +12,14 @@ L'entreprise Woodytoys vous contacte car son serveur web semble capricieux depui
 Aujourd'hui, le site http://www.woodytoys.lab refuse de s'afficher.  Par contre, la page d'accueil est bel et bien accessible via http://www.woodytoys.lab/index.html.  Le blog, quant à lui, ne semble pas touché par la même bizarrerie.   
 
 ## Collecte des symptômes  
-<img width="769" height="88" alt="image" src="https://github.com/user-attachments/assets/664c843c-0929-47da-a06c-e14eaf21e6a4" />  
-Le serveur dit que la ressource www.woodytoys.lab n'existe pas. Pourtant ...  
+<img width="769" height="88" alt="image" src="https://github.com/user-attachments/assets/664c843c-0929-47da-a06c-e14eaf21e6a4" />   
+Le serveur dit que la ressource www.woodytoys.lab n'existe pas. Pourtant ...    
 
-<img width="761" height="250" alt="image" src="https://github.com/user-attachments/assets/657b68ff-fa17-4134-9649-29be32cc8a89" />  
-Index.html fonctionne.  
+<img width="761" height="250" alt="image" src="https://github.com/user-attachments/assets/657b68ff-fa17-4134-9649-29be32cc8a89" />   
+Index.html fonctionne.    
 
 ## Identification et description du problème   
-Le serveur cherche un fichier autorisé qu'il ne trouve pas donc on va aller voir dans "sites-enabled".   
+Le serveur cherche un fichier autorisé qu'il ne trouve pas donc on va aller voir dans "sites-enabled".     
 <img width="829" height="584" alt="image" src="https://github.com/user-attachments/assets/4c20debf-536a-46cb-b08a-6541987ca7d0" />  
 Nous pouvons voir que la ligne DirectoryIndex est suivie de home.html alors que le fichier du site s'appelle index.html.   
 
