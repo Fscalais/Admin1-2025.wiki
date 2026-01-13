@@ -21,11 +21,14 @@ Le serveur dit que la ressource www.woodytoys.lab n'existe pas. Pourtant ...
 Index.html fonctionne.    
 
 ## Identification et description du problème   
-Le serveur cherche un fichier autorisé qu'il ne trouve pas donc on va aller voir dans "sites-enabled".     
-<img width="829" height="584" alt="image" src="https://github.com/user-attachments/assets/4c20debf-536a-46cb-b08a-6541987ca7d0" />  
+Le serveur cherche un fichier autorisé qui devrait s'appeler "index.html" mais il ne le trouve pas donc on va aller voir dans "sites-enabled".   
+  
+<img width="829" height="584" alt="image" src="https://github.com/user-attachments/assets/4c20debf-536a-46cb-b08a-6541987ca7d0" />    
+
 Nous pouvons voir que la ligne DirectoryIndex est suivie de home.html alors que le fichier du site s'appelle index.html.   
 
-<img width="683" height="252" alt="image" src="https://github.com/user-attachments/assets/86e02e52-1238-42ac-b2c6-7f98d3df63ab" />  
+<img width="683" height="252" alt="image" src="https://github.com/user-attachments/assets/86e02e52-1238-42ac-b2c6-7f98d3df63ab" />    
+
 On peut voir que en remplaçant juste le nom
 
 
