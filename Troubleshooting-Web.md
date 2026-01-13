@@ -25,11 +25,18 @@ Le serveur cherche un fichier autorisé qui devrait s'appeler "index.html" mais 
   
 <img width="829" height="584" alt="image" src="https://github.com/user-attachments/assets/4c20debf-536a-46cb-b08a-6541987ca7d0" />    
 
-Nous pouvons voir que la ligne DirectoryIndex est suivie de home.html alors que le fichier du site s'appelle index.html.   
+Nous pouvons voir que la ligne DirectoryIndex est suivie de home.html alors que le fichier du site s'appelle index.html.  
+
+Donc c'est un problème de cohérence de nommage de fichier. Le fichier html s'appelle index.html alors que dans la DirectoryIndex, qui est la page de redirection que le serveur envoie par défaut, le fichier s'appelle home.html.  
+
+## Proposition de solution  
+
+2 solutions sont possibles ici : soit on change la ligne DirectoryIndex par index.html, soit on change le nom du fichier index.html par home.html. J'ai choisis de changer la ligne DirectoryIndex qui n'est peut-être pas la meilleure option si on ajoute des sites par la suite mais qui dans ce cas là m'a semblé plus simple pour un fonctionnement rapide.  
 
 <img width="683" height="252" alt="image" src="https://github.com/user-attachments/assets/86e02e52-1238-42ac-b2c6-7f98d3df63ab" />    
 
-On peut voir que en remplaçant juste le nom
+On peut voir que en remplaçant juste le nom, on a bien accès au site www.woodytoys.lab.  
+
 
 
 
